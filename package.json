@@ -1,0 +1,1 @@
+{"name":"motionforge","version":"0.1.0","type":"module","license":"MIT","exports":"./src/index.js","scripts":{"test":"node --test"},"peerDependencies":{"gsap":"^3.12.0","lenis":"^1.1.0"}}
