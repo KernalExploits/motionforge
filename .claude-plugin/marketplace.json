@@ -1,0 +1,16 @@
+{
+  "name": "motionforge-toolkit",
+  "owner": {
+    "name": "MotionForge Contributors"
+  },
+  "description": "MotionForge frontend engineering toolkit.",
+  "plugins": [
+    {
+      "name": "motionforge",
+      "source": "./",
+      "description": "Modular frontend engineering skills, animation recipes, accessibility, and quality workflows.",
+      "version": "0.2.0",
+      "category": "development"
+    }
+  ]
+}

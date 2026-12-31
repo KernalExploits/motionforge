@@ -1,0 +1,18 @@
+name: Propose an enhancement
+description: Suggest a reusable frontend workflow or component.
+title: '[Feature] '
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Developer problem
+      description: What is hard today and why does an existing tool not solve it?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Proposed behavior and acceptance criteria
+      description: Include keyboard, reduced-motion, responsive and cleanup expectations.
+    validations:
+      required: true

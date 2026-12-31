@@ -1,0 +1,24 @@
+name: Report a bug
+description: Reproducible problems with a skill, component, audit or CLI.
+title: '[Bug] '
+labels: []
+body:
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Include commands, component ID or skill, expected and actual behavior.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Node version, OS, browser and MotionForge version
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence (redacted)
+      description: Include console output, screenshots or a minimal fixture without secrets.

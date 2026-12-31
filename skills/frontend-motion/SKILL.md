@@ -1,6 +1,19 @@
 ---
 name: frontend-motion
-description: Implement and review accessible, responsive frontend motion with GSAP, Lenis, Motion and Three.js. Use for website design and animation tasks.
+description: Coordinate a multi-part frontend motion implementation across animation, scrolling and 3D techniques. Use when several motion problems must be planned together; use a specialized MotionForge skill for a single technique.
+license: MIT
 ---
-# Frontend motion
-Inspect the existing framework, dependencies and design before editing. Preserve working functionality. Establish typography, spacing, color and responsive breakpoints before animation. Use CSS for simple transitions, GSAP for sequenced timelines and scroll triggers, Motion for React layout transitions, and Three.js only when 3D materially helps. Never install all engines by default. Use one scroll controller. Scope GSAP contexts to component roots and revert on unmount. Respect prefers-reduced-motion, keep content visible without JavaScript, avoid scroll hijacking and preserve keyboard navigation. Prefer transform and opacity; avoid layout animation in scroll loops. Test at 360, 768 and 1440 CSS pixels, check overflow, keyboard focus, console errors and reduced motion. Run existing build and tests. Report actual results and untested behavior. Never fabricate performance measurements.
+# Frontend motion orchestration
+
+1. Inspect the project stack, motion dependencies, current design and target user flow. Preserve existing behavior and avoid installing every engine.
+2. Choose the smallest technique: CSS for feedback, GSAP for sequenced timelines and ScrollTrigger for linked scrolling, Motion for React presence/layout, optional Lenis only for justified smoothing, Three or R3F for meaningful 3D.
+3. Agree which component owns each lifecycle, and give each one a cleanup. Keep content visible without JS, one scroll controller, and accessible controls in the DOM.
+4. Establish static design and motion preferences before adding decorative effects. Avoid delays or scroll interception around critical actions.
+5. Use the relevant standalone MotionForge skill if installed, rather than loading the whole collection. The bundled recipe contains the original starter motion runtime.
+
+## Verify
+- Test reduced motion, keyboard, narrow and desktop viewports.
+- Scroll, navigate away, remount and inspect for duplicate tickers, listeners, pin spacers and canvases.
+- Run the actual build and relevant browser tests. Report observed results and untested behavior.
+
+Read [the implementation recipe](references/recipe.md) for the original scoped GSAP/Lenis runtime.

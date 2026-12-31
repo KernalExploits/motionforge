@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Token sample</title>
+<style>
+:root{color-scheme:light dark;--paper:#fcfaf4;--surface:#fffdf8;--ink:#20281f;--outline:#657263;--action:#244f38;--on-action:#fff;--space:clamp(.85rem,3vw,1.5rem);--radius:.4rem}
+@media(prefers-color-scheme:dark){:root{--paper:#17251c;--surface:#213326;--ink:#f4f6ed;--outline:#a7b7aa;--action:#cce0b9;--on-action:#18271c}}
+body{background:var(--paper);color:var(--ink);font:1rem/1.5 system-ui,sans-serif;margin:0;padding:var(--space)}
+article{border:1px solid var(--outline);background:var(--surface);border-radius:var(--radius);padding:var(--space);max-width:36rem}
+button{background:var(--action);color:var(--on-action);border:0;padding:.8rem 1rem;font:inherit;border-radius:var(--radius)}
+button:focus-visible{outline:3px solid var(--outline);outline-offset:3px}button:disabled{background:var(--surface);color:var(--ink);border:1px solid var(--outline)}h1{font-size:clamp(1.6rem,4vw,2.6rem)}
+</style><main><article><h1>Action tokens</h1><p>Theme-aware surface, text, outline and action roles.</p><button onclick="this.textContent='Ready';this.disabled=true">Mark as ready</button> <button disabled>Unavailable</button></article></main>
+</html>

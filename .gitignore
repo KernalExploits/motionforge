@@ -1,0 +1,12 @@
+node_modules/
+dist/
+playwright-report/
+test-results/
+coverage/
+.motionforge/
+.motionforge.json
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store

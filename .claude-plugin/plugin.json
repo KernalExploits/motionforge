@@ -1,0 +1,17 @@
+{
+  "name": "motionforge",
+  "version": "0.2.0",
+  "description": "Modular frontend engineering skills, animation recipes, accessibility, and quality workflows.",
+  "author": {
+    "name": "MotionForge Contributors"
+  },
+  "repository": "https://github.com/KernalExploits/motionforge",
+  "license": "MIT",
+  "keywords": [
+    "frontend",
+    "agent-skills",
+    "gsap",
+    "accessibility",
+    "playwright"
+  ]
+}

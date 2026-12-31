@@ -1,1 +1,88 @@
-{"name":"motionforge","version":"0.1.0","type":"module","license":"MIT","exports":"./src/index.js","scripts":{"test":"node --test"},"peerDependencies":{"gsap":"^3.12.0","lenis":"^1.1.0"}}
+{
+  "name": "motionforge",
+  "version": "0.2.0",
+  "description": "Portable agent skills, accessible frontend components, and measured browser quality checks.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "keywords": [
+    "agent-skills",
+    "claude-code",
+    "gsap",
+    "frontend",
+    "accessibility",
+    "playwright"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KernalExploits/motionforge.git"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./components": "./components/index.mjs",
+    "./components/react": "./components/react.mjs",
+    "./components/styles.css": "./components/styles.css",
+    "./audit": "./lib/audit.mjs"
+  },
+  "bin": {
+    "motionforge": "./bin/motionforge.mjs"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "src",
+    "components",
+    "skills",
+    ".claude-plugin",
+    "docs",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "test:skills": "node scripts/validate-skills.mjs",
+    "build": "node docs-site/build.mjs",
+    "serve": "node scripts/serve.mjs dist/site",
+    "test:browser": "playwright test && node --test browser-tests/quality.audit.mjs",
+    "check": "npm run test:skills && npm test && npm run build && npm run test:browser",
+    "audit:deps": "npm audit --audit-level=high"
+  },
+  "peerDependencies": {
+    "gsap": "^3.12.0",
+    "lenis": "^1.1.0",
+    "react": ">=18 <20",
+    "react-dom": ">=18 <20"
+  },
+  "peerDependenciesMeta": {
+    "gsap": {
+      "optional": true
+    },
+    "lenis": {
+      "optional": true
+    },
+    "react": {
+      "optional": true
+    },
+    "react-dom": {
+      "optional": true
+    }
+  },
+  "dependencies": {
+    "@axe-core/playwright": "^4.10.0",
+    "pixelmatch": "^7.1.0",
+    "playwright": "^1.66.1",
+    "pngjs": "^7.0.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "esbuild": "^0.28.2",
+    "gsap": "^3.12.0",
+    "lenis": "^1.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  }
+}
